@@ -5,3 +5,4 @@
 5. [WiFi](https://github.com/MisterRager/Codelab-Indicator-Lights/wiki/WiFi:-Espressif's-Killer-Feature)
 6. [HTTP Client](https://github.com/MisterRager/Codelab-Indicator-Lights/wiki/HTTP-Client:-Go-Fetch)
 7. [Reading JSON](https://github.com/MisterRager/Codelab-Indicator-Lights/wiki/Getting-Data-From-cJSON)
+XX. [Debgugging](https://github.com/MisterRager/Codelab-Indicator-Lights/wiki/Problem%3F)
