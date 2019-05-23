@@ -3,6 +3,7 @@ Since the codelab is centered on using PlatformIO, it's a must-have to continue.
 
 ![Code](https://code.visualstudio.com/assets/blogs/2017/10/24/blueicon.png)  
 [Visual Studio Code](https://code.visualstudio.com/download) | [PlatformIO](https://platformio.org/install/ide?install=vscode)
+_source: [platformio downloads page](https://platformio.org/platformio-ide)_
 
 ![Atom](https://github-atom-io-herokuapp-com.freetls.fastly.net/assets/index-logo-112585a3112ec646fa9e426f835b1626094f57354fd7dd059a8f455881654ad2.svg)  
 [Atom](https://atom.io) | [PlatformIO](https://platformio.org/install/ide?install=atom)
