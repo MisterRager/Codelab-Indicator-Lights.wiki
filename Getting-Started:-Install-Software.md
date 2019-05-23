@@ -9,3 +9,5 @@ _source: [platformio downloads page](https://platformio.org/platformio-ide)_
 [Atom](https://atom.io) | [PlatformIO](https://platformio.org/install/ide?install=atom)
 
 For those that prefer to stay out of graphical environments, [PlatformIO Core](https://docs.platformio.org/en/stable/core.html) can do everything from the command line.
+
+### On OSX, drivers for the CP2102 USB to Serial adapter are not installed by default. Find them at the [silabs website](https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers).
