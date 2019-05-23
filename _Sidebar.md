@@ -1,5 +1,5 @@
 1. [HOME](https://github.com/MisterRager/Codelab-Indicator-Lights/wiki)
-2. [Install PlatformIO](https://github.com/MisterRager/Codelab-Indicator-Lights/wiki/Getting-Started:-Install-PlatformIO)
+2. [Install Software](https://github.com/MisterRager/Codelab-Indicator-Lights/wiki/Getting-Started:-Install-Software)
 3. [Fetch & Open Project](https://github.com/MisterRager/Codelab-Indicator-Lights/wiki/Open-Scaffold-Project)
 4. [Lights!](https://github.com/MisterRager/Codelab-Indicator-Lights/wiki/Lights!)
 5. [WiFi](https://github.com/MisterRager/Codelab-Indicator-Lights/wiki/WiFi:-Espressif's-Killer-Feature)
