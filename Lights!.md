@@ -1,6 +1,7 @@
 # Lights!
 
 ![A Neopixel](https://cdn-learn.adafruit.com/assets/assets/000/010/668/original/leds_neo-closeup.jpg?1377729545)
+_source: [Adafruit Neopixel Uberguide](https://learn.adafruit.com/adafruit-neopixel-uberguide/the-magic-of-neopixels)_
 
 This module may lack a screen, but the 22 "neopixel" lights arranged around the edge on the backside are bright (2.5W/each at full white) and individually addressable with 24 bits of color (8 per channel, rgb). Provided is `ui/color_ring.h`, a collection of utility functions that manipulate the lights:
 
